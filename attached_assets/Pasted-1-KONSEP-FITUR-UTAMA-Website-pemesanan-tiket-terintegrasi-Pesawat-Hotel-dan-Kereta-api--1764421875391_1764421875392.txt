@@ -1,0 +1,122 @@
+1. KONSEP & FITUR UTAMA:
+
+Website pemesanan tiket terintegrasi: Pesawat, Hotel, dan Kereta api
+
+Nama brand: "Nusantara Travel" dengan tagline "Satu Platform untuk Semua Perjalananmu"
+
+Target pengguna: Traveler domestik Indonesia
+
+2. STRUKTUR WEBSITE LENGKAP:
+
+Header: Logo + navigasi (Beranda, Pesawat, Kereta, Hotel, Promo) + user account
+
+Halaman Beranda:
+
+Hero section dengan search box bertab (Pesawat/Hotel/Kereta)
+
+Form pencarian dengan field relevan masing-masing jenis tiket
+
+Section "Mengapa Memilih Kami" dengan fitur unggulan
+
+Banner promo dan penawaran spesial
+
+Halaman Pencarian:
+
+Filter lengkap (harga, waktu, maskapai, kelas, rating)
+
+Tampilan hasil dalam card yang informatif
+
+Sorting hasil berdasarkan relevansi
+
+Halaman Pemesanan:
+
+Form data penumpang/pemesan
+
+Ringkasan pesanan dan breakdown harga
+
+Proses multi-step yang user-friendly
+
+Halaman Pembayaran:
+
+Opsi pembayaran utama: Transfer DANA
+
+Instruksi detail pembayaran DANA
+
+Upload bukti transfer dengan validasi file
+
+Halaman Konfirmasi:
+
+Status pemesanan berhasil
+
+Booking code dan instruksi follow-up
+
+Timeline proses verifikasi
+
+Footer: Informasi perusahaan, kontak, sosial media, kebijakan
+
+3. DESAIN & UI/UX:
+
+Warna Dominan: Gradasi merah putih modern
+
+Primary: Gradien merah (#b91c1c → #dc2626 → #fef2f2)
+
+Secondary: White (#ffffff) dan light red (#fecaca)
+
+Typography: Font modern (Poppins/Inter) dengan hierarki jelas
+
+Style: Minimalis, clean, dengan elemen:
+
+Card dengan shadow dan border-radius
+
+Button dengan hover effects
+
+Ikon konsisten dan intuitif
+
+Micro-interactions yang halus
+
+4. METODE PEMBAYARAN:
+
+Transfer DANA sebagai opsi utama
+
+Nomor DANA: 083831969909 a/n Admin Nusantara Travel
+
+Instruksi pembayaran detail:
+
+Langkah-langkah transfer via app DANA
+
+Upload bukti transfer wajib
+
+Validasi format file (JPG/PNG, max 2MB)
+
+5. FITUR TEKNIS:
+
+Responsif sempurna (desktop, tablet, mobile)
+
+Proses intuitif maksimal 5 langkah dari pencarian ke konfirmasi
+
+Form validation real-time dengan feedback jelas
+
+Loading optimization untuk performa cepat
+
+Error handling yang user-friendly
+
+6. PENGALAMAN PENGGUNA:
+
+Navigasi sederhana dan intuitif
+
+Proses booking tanpa hambatan
+
+Informasi harga transparan (tidak ada hidden cost)
+
+Konfirmasi dan notifikasi yang jelas setiap langkah
+
+7. KONTEN & BRANDING:
+
+Tone of voice: Ramah, profesional, dan helpful
+
+Konten dalam Bahasa Indonesia yang jelas
+
+Trust elements: Testimoni, badge keamanan, customer support 24/7
+
+HASIL AKHIR YANG DIHARAPKAN:
+Website travel profesional dengan identitas merah-putih kuat, fungsionalitas lengkap, dan user experience yang exceptional dari pencarian sampai pembayaran.
