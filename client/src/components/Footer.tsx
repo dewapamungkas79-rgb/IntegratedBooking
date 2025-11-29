@@ -1,6 +1,6 @@
 import { Link } from "wouter";
-import { Plane, Phone, Mail, MapPin, Clock } from "lucide-react";
-import { SiInstagram, SiFacebook, SiTwitter, SiWhatsapp } from "react-icons/si";
+import { Plane, Phone, Mail, MapPin, Clock, Share2, MessageCircle, Heart, Send } from "lucide-react";
+import { SiInstagram, SiFacebook, SiWhatsapp } from "react-icons/si";
 
 export function Footer() {
   return (
@@ -38,7 +38,7 @@ export function Footer() {
                 className="flex h-9 w-9 items-center justify-center rounded-md bg-muted hover-elevate"
                 data-testid="link-twitter"
               >
-                <SiTwitter className="h-4 w-4" />
+                <Share2 className="h-4 w-4" />
               </a>
               <a
                 href="#"
